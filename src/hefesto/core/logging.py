@@ -1,0 +1,1 @@
+# Configuração centralizada de logs estruturado

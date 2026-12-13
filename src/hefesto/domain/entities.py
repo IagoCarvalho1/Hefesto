@@ -1,0 +1,1 @@
+# Entidades de negócio puras (Tom de Voz, Projeto)

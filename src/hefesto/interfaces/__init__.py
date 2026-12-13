@@ -1,0 +1,1 @@
+# Pontos de entrada (Como o usuário/sistema aciona o core)

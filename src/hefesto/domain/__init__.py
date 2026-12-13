@@ -1,0 +1,1 @@
+# O coração do Hefesto (Zero dependência de IA ou Banco)

@@ -1,0 +1,1 @@
+# Fase 4: Rotas FastAPI (para Web e app iOS SwiftUI)

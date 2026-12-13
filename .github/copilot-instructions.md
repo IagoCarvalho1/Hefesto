@@ -1,0 +1,1 @@
+# Regras de Tech Lead para sua IDE

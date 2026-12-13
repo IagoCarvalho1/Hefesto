@@ -1,0 +1,1 @@
+# Cliente isolado do Google Gemini (Structured Outputs)

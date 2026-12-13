@@ -1,0 +1,1 @@
+ # Comunicação com o mundo externo (Detalhes técnicos)

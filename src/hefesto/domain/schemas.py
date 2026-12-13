@@ -1,0 +1,1 @@
+# Contratos Pydantic (Carrossel, LinkedIn, Roteiro, Newsletter)

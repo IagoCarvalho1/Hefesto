@@ -1,0 +1,1 @@
+ # Fase 1: Execução e testes via terminal
