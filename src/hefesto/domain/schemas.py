@@ -4,7 +4,7 @@ from pydantic import BaseModel, Field
 
 
 class CarouselSlide(BaseModel):
-    slide_number: int = Field(gt=0, lt=100, description="Número de slide(Carousel)")
+    slide_number: int = Field(ge=1, le=99, description="Número de slide(Carousel)")
     title: str = Field(min_length=3, max_length=100, description="Titulo do slide")
     content: str = Field(min_length=10, max_length=500, description="Conteúdo do slide")
     visual_suggestion: str = Field(max_length=1000, description="Sugestão de imagem para o slide")
