@@ -1,4 +1,1 @@
-# Visão geral, setup e guia de execução
-
-[![License: Proprietary](https://shields.io "Software proprietário. Uso comercial e edição proibidos sem autorização.")](./LICENSE)
-
+[🔒 Licença Proprietária — Todos os direitos reservados](./LICENSE "Uso comercial e edição proibidos sem autorização.")
