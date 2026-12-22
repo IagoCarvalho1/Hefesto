@@ -1,5 +1,6 @@
 # Contratos Pydantic (Carrossel, LinkedIn, Roteiro, Newsletter)
 from typing import Literal
+
 from pydantic import BaseModel, Field
 
 

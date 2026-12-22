@@ -12,6 +12,7 @@ dependencies = [
     "pydantic>=2.14.4",
     "pydantic-settings>=2.16.4",
     "python-dotenv>=1.2.4",
+    "youtube-transcript-api>=1.2.6",
 ]
 
 [project.scripts]

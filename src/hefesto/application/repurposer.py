@@ -1,7 +1,18 @@
 # Orquestra as etapas da cadeia de geração
-from hefesto.application.prompts import build_instagram_carousel_prompt, build_linkedin_post_prompt, build_short_video_prompt, build_newsletter_prompt
-from hefesto.domain.schemas import InstagramCarousel, LinkedInPost, ShortVideoScript, Newsletter
+from hefesto.application.prompts import (
+    build_instagram_carousel_prompt,
+    build_linkedin_post_prompt,
+    build_newsletter_prompt,
+    build_short_video_prompt,
+)
+from hefesto.domain.schemas import (
+    InstagramCarousel,
+    LinkedInPost,
+    Newsletter,
+    ShortVideoScript,
+)
 from hefesto.infrastructure.llm.gemini_client import GeminiClient
+
 
 class ContentRepurposer:
     def __init__ (self, client: GeminiClient):
